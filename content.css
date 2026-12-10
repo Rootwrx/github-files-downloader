@@ -1,0 +1,77 @@
+.ghdl-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  margin-left: 8px;
+  padding: 2px 6px;
+  min-width: 24px;
+  height: 24px;
+  font-size: 12px;
+  line-height: 1;
+  vertical-align: middle;
+  cursor: pointer;
+  color: var(--fgColor-muted, #59636e);
+  background: var(--bgColor-muted, #f6f8fa);
+  border: 1px solid var(--borderColor-default, #d1d9e0);
+  border-radius: 6px;
+  opacity: 1;
+  flex: 0 0 auto;
+  white-space: nowrap;
+  transition: color .1s, border-color .1s, background-color .1s, opacity .1s;
+}
+.ghdl-btn:hover,
+.ghdl-btn:focus-visible {
+  color: var(--fgColor-accent, #0969da);
+  border-color: var(--borderColor-accent-emphasis, #0969da);
+  background: var(--bgColor-accent-muted, #ddf4ff);
+}
+.ghdl-btn.ghdl-busy {
+  opacity: 0.75;
+  pointer-events: none;
+}
+.ghdl-btn.ghdl-err {
+  color: var(--fgColor-danger, #d1242f);
+  border-color: var(--borderColor-danger-emphasis, #d1242f);
+  background: var(--bgColor-danger-muted, #ffebe9);
+}
+.ghdl-btn svg {
+  fill: currentColor;
+  flex: 0 0 auto;
+}
+
+/* "Download this folder" bar above the file list */
+.ghdl-bar {
+  display: flex;
+  justify-content: flex-end;
+  margin: 0 0 8px;
+}
+.ghdl-bar-btn {
+  opacity: 1;
+  margin-left: 0;
+  padding: 4px 10px;
+  height: 28px;
+}
+
+/* Download button on a single file page */
+.ghdl-file-wrap {
+  display: inline-flex;
+  margin-left: 8px;
+  vertical-align: middle;
+  align-self: center;
+}
+.ghdl-file-wrap.ghdl-bar {
+  display: flex;
+  margin-left: 0;
+}
+
+/* Keep the button snug next to the filename in GitHub's current file list */
+.react-directory-filename-column .ghdl-btn {
+  margin-left: 6px;
+}
+
+/* Older GitHub file-list layouts */
+.js-navigation-item .ghdl-btn,
+.Box-row .ghdl-btn {
+  margin-left: 8px;
+}

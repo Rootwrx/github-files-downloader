@@ -1,0 +1,23 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+  body{font:13px system-ui,sans-serif;width:320px;padding:12px}
+  label{display:block;margin:10px 0 4px;font-weight:600}
+  select,input{width:100%;box-sizing:border-box;padding:6px}
+  button{margin-top:12px;padding:6px 12px}
+  small{color:#666;display:block;margin-top:4px}
+</style></head>
+<body>
+  <label for="mode">Folder download mode</label>
+  <select id="mode">
+    <option value="downloads">Save into Downloads/&lt;repo&gt;/… (recommended)</option>
+    <option value="folder">Pick a destination folder</option>
+    <option value="zip">Single .zip file</option>
+  </select>
+  <small>"Pick a destination folder": Chrome blocks Desktop, Documents, Downloads and your home folder themselves. Choose or create a subfolder inside them.</small>
+  <label for="token">GitHub token (optional)</label>
+  <input id="token" type="password" placeholder="ghp_… / github_pat_…">
+  <small>Needed for private repos and to avoid the 60 requests/hour limit.</small>
+  <button id="save">Save</button> <span id="ok"></span>
+  <script src="popup.js"></script>
+</body></html>

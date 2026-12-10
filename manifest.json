@@ -1,0 +1,35 @@
+{
+  "manifest_version": 3,
+  "name": "GitHub Downloader",
+  "version": "0.3.2",
+  "description": "Download any file or folder (recursively, structure preserved) from a GitHub repo page.",
+  "permissions": [
+    "storage",
+    "downloads"
+  ],
+  "host_permissions": [
+    "https://api.github.com/*",
+    "https://raw.githubusercontent.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://github.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "content.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "GitHub Downloader"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
